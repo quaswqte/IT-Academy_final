@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pkl
+*.txt
+!.gitignore
+!requirements.txt
+.ipynb_checkpoints/
